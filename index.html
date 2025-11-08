@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ShopLite — Minimal E-commerce</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- NAV -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#" class="brand">ShopLite</a>
+      <nav class="menu" aria-label="primary">
+        <a href="#">Home</a>
+        <a href="#products">Products</a>
+        <a href="#deals">Deals</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="actions">
+        <a class="btn ghost" href="#login">Login</a>
+        <a class="btn" href="#products">Shop</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container wrap">
+      <div>
+        <h1 class="title"><span class="spark">Minimal store UI</span> built with pure HTML + CSS.</h1>
+        <p class="subtitle">Clean grid, product cards, category chips, newsletter, and footer—ready to plug into Django templates.</p>
+        <div style="display:flex; gap:10px; flex-wrap:wrap">
+          <a class="btn" href="#products">Browse products</a>
+          <a class="btn ghost" href="#deals">View deals</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <span class="ribbon badge">New season</span>
+        <img src="https://images.unsplash.com/photo-1511385348-a52b4a160dc2?q=80&w=1600&auto=format&fit=crop" alt="Hero">
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="section">
+    <div class="container">
+      <h2>Categories</h2>
+      <div class="grid-cat">
+        <a class="cat" href="#products">
+          <span class="badge">Hot</span>
+          <div class="name">Electronics</div>
+        </a>
+        <a class="cat" href="#products"><div class="name">Fashion</div></a>
+        <a class="cat" href="#products"><div class="name">Home</div></a>
+        <a class="cat" href="#products"><div class="name">Sports</div></a>
+        <a class="cat" href="#products"><div class="name">Beauty</div></a>
+        <a class="cat" href="#products"><div class="name">Toys</div></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="section">
+    <div class="container">
+      <h2>Featured Products</h2>
+      <div class="grid">
+        <!-- Card 1 -->
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517059224940-d4af9eec41e5?q=80&w=1200&auto=format&fit=crop" alt="Headphones">
+          </div>
+          <div class="body">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="badge new">New</span>
+              <span class="stars" aria-label="4.5 stars"></span>
+            </div>
+            <h3 style="margin:.5rem 0 0">Wireless Headphones</h3>
+            <p style="color:var(--muted); margin:.25rem 0 .6rem">Noise-canceling, 30h battery</p>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <div><span class="price">₹4,499</span><span class="strike">₹5,299</span></div>
+              <a class="btn" href="#">Add</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=1200&auto=format&fit=crop" alt="Sneakers">
+          </div>
+          <div class="body">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="badge">Trending</span>
+              <span class="stars" aria-label="4 stars"></span>
+            </div>
+            <h3 style="margin:.5rem 0 0">Street Sneakers</h3>
+            <p style="color:var(--muted); margin:.25rem 0 .6rem">Lightweight &amp; comfy</p>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <div><span class="price">₹2,299</span></div>
+              <a class="btn" href="#">Add</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1523475496153-3d6cc0f0bf3a?q=80&w=1200&auto=format&fit=crop" alt="Lamp">
+          </div>
+          <div class="body">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="badge">Home</span>
+              <span class="stars" aria-label="5 stars"></span>
+            </div>
+            <h3 style="margin:.5rem 0 0">Nordic Desk Lamp</h3>
+            <p style="color:var(--muted); margin:.25rem 0 .6rem">Warm LED • matte</p>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <div><span class="price">₹1,499</span></div>
+              <a class="btn" href="#">Add</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?q=80&w=1200&auto=format&fit=crop" alt="Speaker">
+          </div>
+          <div class="body">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="badge">Deal</span>
+              <span class="stars" aria-label="4 stars"></span>
+            </div>
+            <h3 style="margin:.5rem 0 0">Portable Speaker</h3>
+            <p style="color:var(--muted); margin:.25rem 0 .6rem">IPX7 • Bass boost</p>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <div><span class="price">₹1,899</span><span class="strike">₹2,299</span></div>
+              <a class="btn" href="#">Add</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478194409487-fa5c1eb18622?q=80&w=1200&auto=format&fit=crop" alt="Backpack">
+          </div>
+          <div class="body">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="badge">Urban</span>
+              <span class="stars" aria-label="4.5 stars"></span>
+            </div>
+            <h3 style="margin:.5rem 0 0">City Backpack</h3>
+            <p style="color:var(--muted); margin:.25rem 0 .6rem">Water-repellent • 18L</p>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <div><span class="price">₹1,299</span></div>
+              <a class="btn" href="#">Add</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200&auto=format&fit=crop" alt="Shoes">
+          </div>
+          <div class="body">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="badge">Fresh</span>
+              <span class="stars" aria-label="4 stars"></span>
+            </div>
+            <h3 style="margin:.5rem 0 0">Runner Pro</h3>
+            <p style="color:var(--muted); margin:.25rem 0 .6rem">Breathable knit</p>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <div><span class="price">₹2,799</span></div>
+              <a class="btn" href="#">Add</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 7 -->
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1523473827532-4fb4a22e6a56?q=80&w=1200&auto=format&fit=crop" alt="Chair">
+          </div>
+          <div class="body">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="badge">Home</span>
+              <span class="stars" aria-label="4.5 stars"></span>
+            </div>
+            <h3 style="margin:.5rem 0 0">Arc Lounge Chair</h3>
+            <p style="color:var(--muted); margin:.25rem 0 .6rem">Ergo curve • oak</p>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <div><span class="price">₹5,999</span></div>
+              <a class="btn" href="#">Add</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 8 -->
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?q=80&w=1200&auto=format&fit=crop" alt="Laptop">
+          </div>
+          <div class="body">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <span class="badge">Pro</span>
+              <span class="stars" aria-label="5 stars"></span>
+            </div>
+            <h3 style="margin:.5rem 0 0">Ultrabook 14”</h3>
+            <p style="color:var(--muted); margin:.25rem 0 .6rem">Metal • 16GB</p>
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <div><span class="price">₹64,990</span></div>
+              <a class="btn" href="#">Add</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="section">
+    <div class="container newsletter">
+      <div>
+        <h2>Get 10% off your first order</h2>
+        <p class="subtitle">Join our newsletter for weekly drops &amp; exclusive deals.</p>
+      </div>
+      <form class="input" action="#" method="get">
+        <input type="email" name="email" placeholder="Enter your email" required>
+        <button class="btn" type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="contact" class="footer">
+    <div class="container">
+      <div class="foot-grid">
+        <div>
+          <div class="brand">ShopLite</div>
+          <p class="subtitle" style="margin:.6rem 0 0">Minimal e-commerce template ready for Django templates.</p>
+        </div>
+        <div>
+          <h3 style="margin:0 0 .6rem; font-size:1rem">Shop</h3>
+          <nav style="display:grid; gap:.35rem">
+            <a href="#products">All products</a>
+            <a href="#deals">Deals</a>
+            <a href="#">New arrivals</a>
+          </nav>
+        </div>
+        <div>
+          <h3 style="margin:0 0 .6rem; font-size:1rem">Support</h3>
+          <nav style="display:grid; gap:.35rem">
+            <a href="#">Shipping</a>
+            <a href="#">Returns</a>
+            <a href="#">FAQ</a>
+          </nav>
+        </div>
+        <div>
+          <h3 style="margin:0 0 .6rem; font-size:1rem">Company</h3>
+          <nav style="display:grid; gap:.35rem">
+            <a href="#">About</a>
+            <a href="#">Careers</a>
+            <a href="#">Contact</a>
+          </nav>
+        </div>
+      </div>
+      <div class="copyright">© 2025 ShopLite. All rights reserved.</div>
+    </div>
+  </footer>
+</body>
+</html>
